@@ -1,0 +1,9 @@
+# Local database credentials
+admin/config/database-local.php
+
+# Uploaded figure photos
+assets/figures/
+
+# OS files
+.DS_Store
+Thumbs.db
